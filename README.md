@@ -83,3 +83,7 @@ string configuration = executionCache.GetOrAdd("DbConnectionString", () =>
 An experimental `DictionarySerializer` implementation (compiled only when the `SERIALIZER` symbol is defined) traverses an object graph and flattens it into a `Dictionary<string, object>`.
 
 *Note: This component is not included in the default build and remains subject to validation before being treated as a stable public API.*
+
+## License
+
+Distributed under the [Apache License, Version 2.0](LICENSE). Earlier versions retain their original licenses.

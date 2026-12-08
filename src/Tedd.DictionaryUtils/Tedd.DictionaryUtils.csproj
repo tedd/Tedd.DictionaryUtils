@@ -6,7 +6,7 @@
 		<Authors>Tedd Hansen</Authors>
 		<Description>Extensions to Dictionary&lt;TKey, TValue&gt;</Description>
 		<Copyright>Tedd Hansen</Copyright>
-		<PackageLicenseFile>LICENSE</PackageLicenseFile>
+		<PackageLicenseExpression>Apache-2.0</PackageLicenseExpression>
 		<PackageProjectUrl>https://github.com/tedd/Tedd.DictionaryUtils</PackageProjectUrl>
 		<RepositoryUrl>https://github.com/tedd/Tedd.DictionaryUtils.git</RepositoryUrl>
 		<RepositoryType>git</RepositoryType>
@@ -36,7 +36,7 @@
 		  <PrivateAssets>all</PrivateAssets>
 		  <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
 		</PackageReference>
-		<PackageReference Include="Tedd.HashSetExtensions" Version="1.0.2" />
+		<PackageReference Include="Tedd.HashSetExtensions" Version="1.0.3" />
 	</ItemGroup>
 
 	<ItemGroup>
